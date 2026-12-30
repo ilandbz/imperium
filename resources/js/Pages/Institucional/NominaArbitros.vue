@@ -32,13 +32,6 @@ const consejoSuperior = [
     cv: 'franciscomartin.pdf'
   },
   {
-    id: 'og-2',
-    nombre: 'Abg. María de los Ángeles Aranda Ponce',
-    cargo: 'Especialista en Derecho Administrativo, Contrataciones con el Estado y Arbitraje',
-    pais: 'pe',
-    cv: 'mariadelosangeles.pdf'
-  },
-  {
     id: 'og-3',
     nombre: 'Abg. Heidi Ivonne Torres Santos de Kulesza',
     cargo: 'Especialista en Derecho Administrativo, Contrataciones con el Estado y Arbitraje',
